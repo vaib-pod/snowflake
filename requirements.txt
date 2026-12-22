@@ -1,0 +1,4 @@
+pygame-ce>=2.4
+numpy>=1.21
+PyOpenGL>=3.1.6
+imageio-ffmpeg>=0.4.9   # only needed for --save
